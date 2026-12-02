@@ -3,8 +3,8 @@
 **Course:** CSC-427 – Fall 2026  
 **Project:** Hair Salon Management Application  
 **Team:** JERM
-## This is a list of items that your portfolio should include:
----
+# This is a list of items that your portfolio should include:
+
 ## 1. Project Title
 
 ## 2. Project Description or Metaphor

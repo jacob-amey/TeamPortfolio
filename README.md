@@ -1,29 +1,38 @@
-# TeamPortfolio
-Team JERM Hair Salon Portfolio for CSC-427 Fall 2026
+# Team JERM | Hair Salon Portfolio
 
+**Course:** CSC-427 – Fall 2026  
+**Project:** Hair Salon Management Application  
+**Team:** JERM
+## This is a list of items that your portfolio should include:
+---
+## 1. Project Title
 
-#List of items that your portfolio should include:
--
--
--
-#1.	Title
+## 2. Project Description or Metaphor
 
-#2.	Description or metaphor
+## 3. High-Level Requirements
 
-#3.	High-level requirements: Use cases, user stories, use case diagrams
+- [ ] Use cases
+- [ ] User stories
+- [ ] Use case diagrams
 
-#4.	Detailed requirements
-	a.	CRC cards for the classes
-	b.	UML class diagrams
-	c.	Mock-ups of the planned graphical user interfaces (GUIs)
-	d.	Data-flow diagrams 
+## 4. Detailed Requirements
 
-#5.	Code documentation: 
-	a.	pull all your Javadoc style comments into HTML. This will be a folder
-	b.	Include the documentation folder in your project GitHub
+- [ ] Class-Responsibility-Collaborator (CRC) cards
+- [ ] UML class diagrams
+- [ ] Graphical user interface (GUI) mockups
+- [ ] Data-flow diagrams
 
-#6.	Testing documentation:
-	a.	Include the code coverage (as a screen capture, for example)
-	b.	Include the test plans you have developed for the project
+## 5. Code Documentation
 
+- [ ] Generate HTML documentation from Javadoc comments.
+- [ ] Include the generated documentation folder in the
+      project GitHub repository.
 
+## 6. Testing Documentation
+
+- [ ] Include code coverage results and screenshots.
+- [ ] Include the test plans developed for the project.
+
+---
+
+*Team JERM | Fall 2026*

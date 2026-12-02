@@ -1,0 +1,3 @@
+Code documentation: 
+pull all your Javadoc style comments into HTML. This will be a folder
+Include the documentation folder in your project GitHub

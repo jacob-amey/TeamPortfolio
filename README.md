@@ -4,7 +4,9 @@
 **Course:** CSC-427 – Fall 2026  
 **Project:** Hair Salon Management Application  
 **Team:** JERM  
-**Authors:** Michael Ferraro, Ruddy Araujo Ramirez, Jacob Amey, Julie Ray, Eden Nozier
+**Authors:** Michael Ferraro, Ruddy Araujo Ramirez, Jacob Amey, Eden Nozier
+
+**SalonApp:** https://github.com/jacob-amey/salonapp
 
 ## 2: Description / Metaphor
 **SalonApp is a hair salon management application designed to simplify appointment scheduling and daily salon operations. It provides customers, stylists, and administrators with a centralized system to manage appointments, customer profiles, and rewards, making the salon experience more organized and efficient.**
@@ -415,7 +417,7 @@
 | **Collaborators** | • User <br> • Authentication <br> • EmailLogIn <br> • PhoneLogIn <br> • Customer <br> • Admin <br> • Service <br> • Appointment <br> • Schedule |
 ### b. UML Class Diagrams
 
-_To be added._
+![UML Class Diagram](docs/images/uml/uml-class-diagram.png)
 
 ### c. GUI Mock-Ups
 

@@ -18,3 +18,14 @@
 | Admin                  | Jake    | Completed         | Yes            | Yes             |
 | Appointment            | Julie   | Completed         | Yes            | Yes             |
 | Customer               | Julie   | Completed         | Yes            | Yes             |
+
+## Testing Results
+
+### Test 1
+![Test 1 Results](TESTING%20IMAGES/Test1.png)
+
+### Test 2
+![Test 2 Results](TESTING%20IMAGES/Test2.png)
+
+### Test 3
+![Test 3 Results](TESTING%20IMAGES/Test3.png)

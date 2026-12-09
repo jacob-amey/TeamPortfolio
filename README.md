@@ -123,7 +123,6 @@ _To be added._
 
 ### a. CRC Cards
 
-<img width="595" height="842" alt="Hair_Salon_crc" src="https://github.com/user-attachments/assets/7333ad38-f79b-472f-b7d7-4ac1f6e66bde" />
 
 
 ### b. UML Class Diagrams

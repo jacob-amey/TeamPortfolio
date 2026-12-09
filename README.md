@@ -34,12 +34,6 @@
 
 ### Use Cases
 
-| **Use Case Name** | *[Add Use Case Name — e.g., User Registration]* |
-| --- | --- |
-| **Description** | *[Add Description]* |
-| **Preconditions** | *[Add Preconditions]* |
-| **Workflow** | 1. User gets sent to login page upon entering website domain<br>2. User must click "Add Account" button<br>3. User must input all data required of them (email, password, username, first and last name) and click "Create Account"<br>4. User must select a secondary authentication method |
-
 | **Use Case Name** | User Login (UTC - 1) |
 | --- | --- |
 | **Description** | Customers, admins and hairdressers must be able to login. |
@@ -115,11 +109,11 @@
 | **Use Case Name** | Confirm message for booking (UC-10) |
 | --- | --- |
 | **Description** | User receives a confirmation message with the details of their appointment, e.g. User's Name, Appointment's Date and the Hairdresser assigned. |
-| **Preconditions** | *[Add Preconditions]* |
-| **Workflow** | *[Add Workflow]* |
-| **Results** | *[Add Results]* |
-| **Alternates** | *[Add Alternates]* |
-| **Entities Involved** | *[Add Entities Involved]* |
+| **Preconditions** | 1. User has a valid account.<br>2. User has selected an offered service.<br>3. User selected an available time. |
+| **Workflow** | 1. User booked an appointment.<br>2. User receives a email with their appointment information. |
+| **Results** | The user has received and confirmed their appointment |
+| **Alternates** | 1. The user has not booked an appointment, so he has to book one.<br>2. The user has not received the confirmation message, they can go to the appointment section to make sure they have the appointment |
+| **Entities Involved** | User, User appointments, Available times, Confirmation Message |
 
 | **Use Case Name** | Password Mismatch (UC-11) |
 | --- | --- |
@@ -297,7 +291,11 @@ _To be added._
 
 ### c. GUI Mock-Ups
 
-_To be added._
+### Graphic User Interface Smaller Screen
+![Graphic User Interface Smaller Screen](./GUI/GUI.jpeg)
+
+### Graphic User Interface Bigger Screen
+![Graphic User Interface Bigger Screen](./GUI/GUIBigger.jpeg)
 
 ### d. Data-Flow Diagrams (DFD)
 

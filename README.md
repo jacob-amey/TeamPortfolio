@@ -30,8 +30,8 @@
 
 ## 6. Testing Documentation
 
-- [ ] Include code coverage results and screenshots.
-- [ ] Include the test plans developed for the project.
+- [x] Include code coverage results and screenshots.
+- [x] Include the test plans developed for the project.
 
 ---
 

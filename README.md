@@ -5,7 +5,7 @@
 **CSC-427 – Software Engineering · Fall 2026**  
 **Project:** SalonApp — Hair Salon Management Application  
 **Team:** JERM  
-**Authors:** Michael Ferraro · Ruddy Araujo Ramirez · Jacob Amey · Julie Ray · Eden Nozier
+**Authors:** Michael Ferraro · Ruddy Araujo Ramirez · Jacob Amey · Eden Nozier
 
 </div>
 
@@ -451,6 +451,12 @@ The UML class diagram illustrates inheritance hierarchies (`User` → `Customer`
 Interactive UI wireframes, screen flows, and layout mock-ups for SalonApp are maintained on our shared Figma board:
 
 - **Figma Board:** [Hair Salon Markup — Interactive GUI Mock-Ups](https://www.figma.com/board/FHV14POIw4K3nJVXJEwhYj/Hair-Salon-Markup?node-id=0-1&t=MiLhVTaoQgs5J8wM-0)
+
+#### Graphic User Interface — Smaller Screen
+![Graphic User Interface Smaller Screen](GUI/GUI.jpeg)
+
+#### Graphic User Interface — Bigger Screen
+![Graphic User Interface Bigger Screen](GUI/GUIBigger.jpeg)
 
 Planned screens and user flows include:
 - **Authentication & Onboarding:** Login portal, New Customer Registration, Password Mismatch / Login Error alerts, and 2FA Method Selection & Verification.

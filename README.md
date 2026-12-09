@@ -25,7 +25,7 @@
 | Must be able to see which hairdresses are available. | Customers, Hairdressers, Admin must be able to see which hairdressers are available. |
 | Must be able to cancel appointment | Customers, Hairdressers, Admin must be able to cancel an appointment |
 | Must be able to change availability | Admin, Hairdressers must be able to change their availability. |
-| Must be able to access user information | Admins and Customer |
+| Must be able to access user information | Customers can view their own profiles, and administrators can view authorized user records. |
 | Must be able to change their own password | Admins, Customers, Hairdressers must be able to login and change their password. |
 | Must show booking confirm message with name, date, hairdresser | Customers must be given a confirmation message that shows their name, the date/time of appointment and the hairdresser that will be working with them. |
 | Must display an error message is password is not right when logging in. | Customers, admin, and hairdressers must get shown an error message if incorrect username or password is entered |
@@ -33,23 +33,32 @@
 | Must be able to create / delete hairdresser accounts. | Admins must have access to be able to create and delete hairdresser accounts |
 | Must be able to view a list of services. | Customers, hairdressers and admins must be able to view a list of services. |
 | Must be a running total of reward points | Admin, customers must be able to see the amount of reward points for each customer |
-| Must be database for storing all relational information | Admin must be able to make SQL inquiries, updates and injections |
+| Must be database for storing all relational information | Admins can use SQL queries, updates, and inserts to manage stored records. |
 
 ### Use Cases
 
-| **Use Case Name** | User Login (UTC - 1) |
+| **Use Case Name** | Customer Registration (UC-0) |
+| --- | --- |
+| **Description** | A prospective customer creates an account so they can sign in and book appointments. |
+| **Preconditions** | The customer can access the registration page and has a valid email address. |
+| **Workflow** | 1. Open the registration page from the sign-in screen.<br>2. Enter a first name, last name, username, email, password, and password confirmation.<br>3. Select **Create Account** and review the information.<br>4. Accept the terms and confirm registration.<br>5. The system creates the account, displays a confirmation, and sends a confirmation email. |
+| **Results** | The customer account is created and the customer can proceed to sign in. UC-2 describes how to set up the preferred two-factor authentication method. |
+| **Alternates** | If a required field is empty, the passwords differ, or the username or email is already registered, the system displays an error and lets the customer correct the form. |
+| **Entities Involved** | Prospective customer, registration form, customer account, confirmation email |
+
+| **Use Case Name** | User Login (UC-1) |
 | --- | --- |
 | **Description** | Customers, admins and hairdressers must be able to login. |
 | **Preconditions** | 1. User must have an account previously made<br>2. User must enter in the correct credentials |
 | **Workflow** | 1. User gets sent to the login page upon entering website domain<br>2. User must enter in username and password<br>3. User must click the "Login" button<br>4. User must authenticate using their previously created authentication method |
 
-| **Use Case Name** | User Auth. (UTC - 2) |
+| **Use Case Name** | User Auth. (UC-2) |
 | --- | --- |
 | **Description** | Customers, admins and hairdressers must select and set up their preferred authentication method. |
 | **Preconditions** | 1. User must have an account previously created.<br>2. User must be logged in using their username and password<br>3. User must have a device or account to provide secondary authentication |
 | **Workflow** | 1. User creates an account and clicks create account<br>2. User is prompted to select their preferred method either phone, authentication app, or email.<br>3. User enters the information required for the selected authentication method.<br>4. User is sent a verification code.<br>5. User enters the verification code or approves the request on their end.<br>6. User's information is verified by system. |
 
-| **Use Case Name** | User Authentication Validation (UTC - 3) |
+| **Use Case Name** | User Authentication Validation (UC-3) |
 | --- | --- |
 | **Description** | Customers, admins and hairdressers must authenticate after logging with their preferred method |
 | **Preconditions** | 1. User must have an account previously created.<br>2. User must be logged in using their username and password<br>3. User must have a device or account to provide secondary authentication |

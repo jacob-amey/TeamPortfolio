@@ -270,17 +270,20 @@
 #### UC-14 — View List of Services
 - **Requirement:** Must be able to view a list of services.
 - **User Story:** Customers, hairdressers, and admins must be able to view a list of services.
-- **Diagram:** _See Figma board in `UC-14.doc` (export PNG to `docs/images/use-case-diagrams/uc-14.png`)._
+
+![UC-14 — View List of Services](docs/images/use-case-diagrams/uc-14.png)
 
 #### UC-15 — Running Total of Reward Points
 - **Requirement:** Must be a running total of reward points.
 - **User Story:** Admins and customers must be able to see the amount of reward points for each customer.
-- **Diagram:** _See Figma board in `UC-15.doc` (export PNG to `docs/images/use-case-diagrams/uc-15.png`)._
+
+![UC-15 — Running Total of Reward Points](docs/images/use-case-diagrams/uc-15.png)
 
 #### UC-16 — Relational Database Storage
 - **Requirement:** Must be a database for storing all relational information.
 - **User Story:** Admins must be able to make SQL inquiries, updates, and insertions.
-- **Diagram:** _See Figma board in `UC-16.doc` (export PNG to `docs/images/use-case-diagrams/uc-16.png`)._
+
+![UC-16 — Relational Database Storage](docs/images/use-case-diagrams/uc-16.png)
 
 ## 4: Detailed Requirements
 

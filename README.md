@@ -5,11 +5,8 @@
 **Team:** JERM  
 **Authors:** Michael Ferraro, Ruddy Araujo Ramirez, Jacob Amey, Julie Ray, Eden Nozier
 
-**SalonApp is a hair salon management application designed to simplify appointment scheduling and daily salon operations. It provides customers, stylists, and administrators with a centralized system to manage appointments, customer profiles, and rewards, making the salon experience more organized and efficient.**
-
 ## 2: Description / Metaphor
-
-_To be added._
+**SalonApp is a hair salon management application designed to simplify appointment scheduling and daily salon operations. It provides customers, stylists, and administrators with a centralized system to manage appointments, customer profiles, and rewards, making the salon experience more organized and efficient.**
 
 ## 3: High-Level Requirements
 

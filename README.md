@@ -135,7 +135,7 @@ _To be added._
 
 ### d. Data-Flow Diagrams (DFD)
 
-_To be added._
+![Full Data Flow Diagram](docs/images/dfd/full-data-flow-diagram.png)
 
 ## 5: Code Documentation
 

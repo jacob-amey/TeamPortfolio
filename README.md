@@ -13,7 +13,7 @@
 
 - [ ] Use cases
 - [ ] User stories
-- [ ] Use case diagrams
+- [x] Use case diagrams
 
 ## 4. Detailed Requirements
 
@@ -24,8 +24,8 @@
 
 ## 5. Code Documentation
 
-- [ ] Generate HTML documentation from Javadoc comments.
-- [ ] Include the generated documentation folder in the
+- [x] Generate HTML documentation from Javadoc comments.
+- [x] Include the generated documentation folder in the
       project GitHub repository.
 
 ## 6. Testing Documentation

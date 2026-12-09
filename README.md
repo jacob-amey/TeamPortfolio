@@ -123,8 +123,135 @@ _To be added._
 
 ### a. CRC Cards
 
+#### User (Abstract Class)
 
+| Field | Details |
+|---|---|
+| **Class** | User (abstract base class) |
+| **Purpose** | Represents a system account and centralizes shared identity, contact, authentication, and authorization behavior for all user roles. |
+| **Key Attributes** | • User ID <br> • Username <br> • Encrypted password <br> • Role <br> • First name and last name <br> • Email address and phone number <br> • Account status |
+| **Responsibilities** | • Store account identity, credentials, contact details, role, and account status. <br> • Authenticate login credentials through the authentication collaborator. <br> • Support password changes and account status checks. <br> • Provide common role-based access information to subclasses. |
+| **Collaborators** | • Authentication <br> • Menu <br> • Admin, Stylist, and Customer subclasses |
 
+---
+
+#### Admin
+
+| Field | Details |
+|---|---|
+| **Class** | Admin (subclass of User) |
+| **Purpose** | Represents an authorized administrator who manages salon users, schedules, services, and appointments across the system. |
+| **Key Attributes** | • Administrator ID <br> • Privilege level <br> • System permissions |
+| **Responsibilities** | • Create and delete stylist accounts. <br> • Search and view user profiles and appointment records. <br> • Book or cancel appointments for customers when authorized. <br> • Edit stylist schedules and service menu details. <br> • Apply elevated permissions while following role-based access rules. |
+| **Collaborators** | • Schedule <br> • Appointment <br> • Service <br> • Customer <br> • Stylist <br> • Menu |
+
+---
+
+#### Stylist
+
+| Field | Details |
+|---|---|
+| **Class** | Stylist (subclass of User) |
+| **Purpose** | Represents a hairdresser who provides salon services, manages availability, and interacts with assigned appointments. |
+| **Key Attributes** | • Hairdresser ID <br> • Service specialties <br> • Active status <br> • Working hours and shifts <br> • Unavailable time blocks |
+| **Responsibilities** | • View daily appointment lists and past or future schedule calendars. <br> • Calculate appointment totals for the current month or pay period. <br> • Update working hours, shifts, and unavailable time-off blocks. <br> • Book or cancel appointments on behalf of eligible customers. <br> • Mark appointments as completed. |
+| **Collaborators** | • Schedule <br> • Appointment <br> • Service <br> • Customer <br> • Admin |
+
+---
+
+#### Customer
+
+| Field | Details |
+|---|---|
+| **Class** | Customer (subclass of User) |
+| **Purpose** | Represents a salon client who browses services, views stylist availability, and manages personal appointment bookings. |
+| **Key Attributes** | • Customer profile details <br> • Appointment history <br> • Upcoming appointments <br> • Contact information inherited from User |
+| **Responsibilities** | • Register a new customer profile account. <br> • Track past and upcoming appointment history. <br> • Browse available salon services and durations. <br> • View stylist availability without seeing other clients' private details. <br> • Book new appointments and cancel upcoming appointments. |
+| **Collaborators** | • Appointment <br> • Service <br> • Schedule <br> • Stylist |
+
+---
+
+#### Appointment
+
+| Field | Details |
+|---|---|
+| **Class** | Appointment |
+| **Purpose** | Represents a scheduled salon booking connecting one customer, one stylist, one service, and a reserved time slot. |
+| **Key Attributes** | • Appointment ID <br> • Customer <br> • Stylist <br> • Selected service <br> • Date and time <br> • Status <br> • Confirmation details |
+| **Responsibilities** | • Create a booking when a customer selects an available service and stylist time slot. <br> • Store appointment details and current status. <br> • Cancel or update appointment status. <br> • Generate booking confirmation messages with customer name, date, and stylist. <br> • Prevent scheduling conflicts by checking availability before reserving a slot. |
+| **Collaborators** | • Customer <br> • Stylist <br> • Schedule <br> • Service <br> • Menu <br> • Admin |
+
+---
+
+#### Schedule
+
+| Field | Details |
+|---|---|
+| **Class** | Schedule |
+| **Purpose** | Represents stylist availability and reserved appointment time slots used to determine when services can be booked. |
+| **Key Attributes** | • Stylist availability <br> • Working hours <br> • Shifts <br> • Unavailable time blocks <br> • Reserved appointment slots |
+| **Responsibilities** | • Store working hours, shifts, and unavailable time blocks. <br> • Display available stylists for a requested service and time. <br> • Reserve slots when appointments are booked. <br> • Release slots when appointments are canceled. <br> • Detect and prevent overlapping appointments. <br> • Allow authorized users to change availability. |
+| **Collaborators** | • Stylist <br> • Appointment <br> • Customer <br> • Admin <br> • Service |
+
+---
+
+#### Service
+
+| Field | Details |
+|---|---|
+| **Class** | Service |
+| **Purpose** | Represents a salon offering that can be displayed, priced, described, selected, and scheduled. |
+| **Key Attributes** | • Service ID <br> • Name <br> • Description <br> • Duration <br> • Price <br> • Availability status |
+| **Responsibilities** | • Display service names, descriptions, prices, and durations. <br> • Indicate whether a service is currently available. <br> • Support customer service selection during booking. <br> • Provide required duration and service details to Appointment and Schedule. <br> • Allow authorized administrators to update service information through the menu. |
+| **Collaborators** | • Menu <br> • Appointment <br> • Schedule <br> • Customer <br> • Stylist <br> • Admin |
+
+---
+
+#### Authentication (Abstract Class)
+
+| Field | Details |
+|---|---|
+| **Class** | Authentication (abstract base class) |
+| **Purpose** | Defines shared login and two-factor authentication behavior for supported sign-in methods. |
+| **Key Attributes** | • Login identifier <br> • Password verification result <br> • Two-factor authentication method <br> • Login session state <br> • Failed attempt count |
+| **Responsibilities** | • Verify login credentials. <br> • Validate user identity. <br> • Generate and verify two-factor authentication codes. <br> • Send two-factor authentication codes to the preferred contact method. <br> • Manage user login sessions. <br> • Handle failed two-factor authentication attempts. |
+| **Collaborators** | • User <br> • EmailLogIn <br> • PhoneLogIn |
+
+---
+
+#### EmailLogIn
+
+| Field | Details |
+|---|---|
+| **Class** | EmailLogIn (extends Authentication) |
+| **Purpose** | Authenticates a user using an email address, password, and two-factor authentication workflow. |
+| **Key Attributes** | • Email address <br> • Password <br> • Two-factor authentication request <br> • Login success or failure state |
+| **Responsibilities** | • Allow a user to log in with email and password. <br> • Validate email format. <br> • Look up the account associated with the email address. <br> • Request two-factor authentication. <br> • Handle incorrect email, passwo |
+| **Collaborators** | Not specified in original CRC card. |
+
+---
+
+#### PhoneLogIn
+
+| Field | Details |
+|---|---|
+| **Class** | PhoneLogIn (extends Authentication) |
+| **Purpose** | Authenticates a user using a phone number, password, verification code, and phone-based two-factor authentication workflow. |
+| **Key Attributes** | • Phone number <br> • Password <br> • Text-message verification code <br> • Preferred phone-based authentication option <br> • Login success or failure state |
+| **Responsibilities** | • Authenticate users with a phone number and password or verification code. <br> • Send verification or two-factor codes by text message. <br> • Validate phone-number credentials before login. <br> • Display an error message when credentials or verification codes are incorrect. <br> • Support the user's preferred phone-based authentication option. |
+| **Collaborators** | • Authentication <br> • User <br> • Customer <br> • Admin <br> • Stylist <br> • Menu |
+
+---
+
+#### Menu
+
+| Field | Details |
+|---|---|
+| **Class** | Menu |
+| **Purpose** | Provides role-based navigation and access to authentication options, user information, password changes, services, and appointment booking functions. |
+| **Key Attributes** | • Available navigation options <br> • Logged-in user role <br> • Preferred authentication method selection <br> • Service list display state <br> • Selected service option |
+| **Responsibilities** | • Display navigation options based on the logged-in user's role. <br> • Let users select a preferred authentication method. <br> • Provide access to user information and password-change functions. <br> • Display all services, available services, prices, and descriptions. <br> • Allow customers to select a service and begin appointment booking. <br> • Allow admins to edit or update the service menu. |
+| **Collaborators** | • User <br> • Authentication <br> • EmailLogIn <br> • PhoneLogIn <br> • Customer <br> • Admin <br> • Service <br> • Appointment <br> • Schedule |
 ### b. UML Class Diagrams
 
 _To be added._

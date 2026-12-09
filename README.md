@@ -419,10 +419,10 @@ _To be added._
 ### c. GUI Mock-Ups
 
 ### Graphic User Interface Smaller Screen
-![Graphic User Interface Smaller Screen](./GUI.jpeg)
+![Graphic User Interface Smaller Screen](./GUI/GUI.jpeg)
 
 ### Graphic User Interface Bigger Screen
-![Graphic User Interface Bigger Screen](./GUIBigger.jpeg)
+![Graphic User Interface Bigger Screen](./GUI/GUIBigger.jpeg)
 
 ### d. Data-Flow Diagrams (DFD)
 
@@ -455,4 +455,3 @@ _To be added._
 
 ### Test 3
 ![Test 3 Results](TESTING%20IMAGES/Test3.png)
->>>>>>> origin/main

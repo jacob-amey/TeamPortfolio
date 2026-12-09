@@ -1,2 +1,0 @@
-High-level requirements: Use cases, user stories, use case diagrams
-Detailed requirements

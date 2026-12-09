@@ -1,5 +1,0 @@
-Detailed requirements
-CRC cards for the classes
-UML class diagrams
-Mock-ups of the planned graphical user interfaces (GUIs)
-Data-flow diagrams 

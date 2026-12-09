@@ -1,3 +1,0 @@
-Testing documentation:
-Include the code coverage (as a screen capture, for example)
-Include the test plans you have developed for the project

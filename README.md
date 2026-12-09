@@ -5,3 +5,16 @@
 **Team:** JERM
 
 **SalonApp is a hair salon management application designed to simplify appointment scheduling and daily salon operations. It provides customers, stylists, and administrators with a centralized system to manage appointments, customer profiles, and rewards, making the salon experience more organized and efficient.**
+
+## 6: Testing Documentation
+| Requirement            | Person  | Coding Completed? | Testing Added? | Testing Passed? |
+|------------------------|---------|:-----------------:|:--------------:|:---------------:|
+| User Services          | Eden    | Completed         | Yes            | Yes             |
+| Appointment Service    | Eden    | Completed         | Yes            | Yes             |
+| User Controller        | Ruddy   | Completed         | Yes            | Yes             |
+| Appointment Controller | Ruddy   | Completed         | Yes            | Yes             |
+| User                   | Michael | Completed         | Yes            | Yes             |
+| Stylist                | Michael | Completed         | Yes            | Yes             |
+| Admin                  | Jake    | Completed         | Yes            | Yes             |
+| Appointment            | Julie   | Completed         | Yes            | Yes             |
+| Customer               | Julie   | Completed         | Yes            | Yes             |

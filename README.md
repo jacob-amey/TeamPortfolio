@@ -451,6 +451,23 @@
 | Appointment            | Julie   | Completed         | Yes            | Yes             |
 | Customer               | Julie   | Completed         | Yes            | Yes             |
 
+### Test Plan
+
+These cases cover the Java console prototype. Start each case with fresh test data.
+
+| Test | Steps | Expected result |
+| --- | --- | --- |
+| Create a user | Create a customer with valid contact details, then try creating the same customer again. | The first request creates the customer. The duplicate is rejected and the user count stays the same. |
+| Update or remove a user | Update an existing user's contact details, then remove the user. | The new details are saved. After removal, the user can no longer be found by ID. |
+| Create an appointment | Book an appointment with a valid customer ID, stylist ID, and date/time. Repeat with the IDs swapped. | The valid booking is created. The request with the roles swapped is rejected. |
+| List appointments | Look up the booking by customer ID and then by stylist ID. | The booking appears in both lists. An unknown user ID returns an empty list. |
+| Modify an appointment | Select an existing booking and enter a new date and time. | The booking is updated successfully. |
+| Cancel an appointment | Cancel an active booking by ID, then try cancelling it again. | The first cancellation succeeds. The second is rejected. |
+
+### Code Coverage
+
+- [Model package coverage](https://github.com/jacob-amey/salonapp/blob/main/docs/images/testing/models-coverage.png)
+- [Service package coverage from the AppointmentServiceTest run](https://github.com/jacob-amey/salonapp/blob/main/docs/images/testing/services-coverage.png)
 ## Testing Results
 
 ### Test 1

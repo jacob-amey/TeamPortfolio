@@ -1,4 +1,5 @@
-# Team JERM | Hair Salon Portfolio
+## 1: Title
+**Team JERM | Hair Salon Portfolio**
 
 **Course:** CSC-427 – Fall 2026  
 **Project:** Hair Salon Management Application  

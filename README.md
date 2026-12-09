@@ -12,7 +12,25 @@
 
 ### User Stories
 
-_To be added._
+| Requirement | User Story |
+| --- | --- |
+| Must be a spot for registering a new account. | Customers must be able to create a customer account. |
+| Must be a spot for logging in. | Customers, admins and hairdressers must be able to login. |
+| Must be able to select a preferred authentication method between (phone, auth app or email). | Customers, admins and hairdressers must select and set up their preferred authentication method |
+| Must be able to authenticate using their preferred method | Customers, admins and hairdressers must authenticate after logging with their preferred method |
+| Must be able to make an appointment | Customers, Hairdressers, Admin must be able to set an appointment |
+| Must be able to see which hairdresses are available. | Customers, Hairdressers, Admin must be able to see which hairdressers are available. |
+| Must be able to cancel appointment | Customers, Hairdressers, Admin must be able to cancel an appointment |
+| Must be able to change availability | Admin, Hairdressers must be able to change their availability. |
+| Must be able to access user information | Admins and Customer |
+| Must be able to change their own password | Admins, Customers, Hairdressers must be able to login and change their password. |
+| Must show booking confirm message with name, date, hairdresser | Customers must be given a confirmation message that shows their name, the date/time of appointment and the hairdresser that will be working with them. |
+| Must display an error message is password is not right when logging in. | Customers, admin, and hairdressers must get shown an error message if incorrect username or password is entered |
+| Must display an error message if passwords do not match when creating an account. | Customers, admin, and hairdressers must get shown an error message if passwords do not match when creating their account |
+| Must be able to create / delete hairdresser accounts. | Admins must have access to be able to create and delete hairdresser accounts |
+| Must be able to view a list of services. | Customers, hairdressers and admins must be able to view a list of services. |
+| Must be a running total of reward points | Admin, customers must be able to see the amount of reward points for each customer |
+| Must be database for storing all relational information | Admin must be able to make SQL inquiries, updates and injections |
 
 ### Use Cases
 

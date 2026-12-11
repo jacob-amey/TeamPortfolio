@@ -5,7 +5,7 @@
 **CSC-427 – Software Engineering · Fall 2026**  
 **Project:** SalonApp — Hair Salon Management Application  
 **Team:** JERM  
-**Authors:** Michael Ferraro · Ruddy Araujo Ramirez · Jacob Amey · Eden Nozier
+**Authors:** Michael Ferraro · Ruddy Araujo Ramirez · Jacob Amey · Eden Nozier · Julie Ray
 
 </div>
 

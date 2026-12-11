@@ -31,6 +31,7 @@
   - [API Reference](#api-reference)
 - [6: Testing Documentation](#6-testing-documentation)
   - [Development & Testing Status](#development--testing-status)
+  - [Test Plan](#test-plan)
   - [Testing Results](#testing-results)
   - [JaCoCo Code Coverage](#jacoco-code-coverage)
 
@@ -59,7 +60,7 @@ SalonApp operates like a **digital salon front desk and master appointment book*
 | **UC-5** | Must show which hairdressers are available. | Customers, hairdressers, and admins must be able to see which hairdressers are available. | Customer, Hairdresser, Admin |
 | **UC-6** | Must allow canceling an appointment. | Customers, hairdressers, and admins must be able to cancel an appointment. | Customer, Hairdresser, Admin |
 | **UC-7** | Must allow changing availability. | Admins and hairdressers must be able to change their availability. | Hairdresser, Admin |
-| **UC-8** | Must allow accessing user information. | Admins and customers must be able to access user information. | Customer, Admin |
+| **UC-8** | Must allow accessing user information. | Customers can view their own profiles, and administrators can view authorized user records. | Customer, Admin |
 | **UC-9** | Must allow changing one's own password. | Admins, customers, and hairdressers must be able to log in and change their password. | Customer, Hairdresser, Admin |
 | **UC-10** | Must show a booking confirmation message with name, date, and hairdresser. | Customers must receive a confirmation message showing their name, appointment date/time, and assigned hairdresser. | Customer |
 | **UC-11** | Must display an error message if the login password is incorrect. | Customers, admins, and hairdressers must see an error message if an incorrect username or password is entered. | Customer, Hairdresser, Admin |
@@ -67,7 +68,7 @@ SalonApp operates like a **digital salon front desk and master appointment book*
 | **UC-13** | Must allow creating and deleting hairdresser accounts. | Admins must have access to create and delete hairdresser accounts. | Admin |
 | **UC-14** | Must allow viewing a list of services. | Customers, hairdressers, and admins must be able to view a list of services. | Customer, Hairdresser, Admin |
 | **UC-15** | Must maintain a running total of reward points. | Admins and customers must be able to see the reward points total for each customer. | Customer, Admin |
-| **UC-16** | Must provide a database for storing all relational information. | Admins must be able to execute SQL inquiries, updates, and insertions. | Admin |
+| **UC-16** | Must provide a database for storing all relational information. | Admins can use SQL queries, updates, and inserts to manage stored records. | Admin |
 
 ### Use Cases
 
@@ -76,14 +77,18 @@ Expand any category below to view the full use case specifications (description,
 <details>
 <summary><strong>Account &amp; Authentication Use Cases (UC-0 – UC-3, UC-9, UC-11, UC-12)</strong></summary>
 
-#### UC-0 — User Registration
-- **Description:** Customers create a new customer account.
-- **Preconditions:** User has an email, password, username, first name, and last name ready.
+#### UC-0 — Customer Registration
+- **Description:** A prospective customer creates an account so they can sign in and book appointments.
+- **Preconditions:** The customer can access the registration page and has a valid email address.
 - **Workflow:**
-  1. User navigates to the login page upon entering the application.
-  2. User clicks the **Add Account** button.
-  3. User inputs all required fields (email, password, username, first name, last name) and clicks **Create Account**.
-  4. User selects a secondary authentication method.
+  1. Open the registration page from the sign-in screen.
+  2. Enter a first name, last name, username, email, password, and password confirmation.
+  3. Select **Create Account** and review the information.
+  4. Accept the terms and confirm registration.
+  5. The system creates the account, displays a confirmation, and sends a confirmation email.
+- **Results:** The customer account is created and the customer can proceed to sign in. UC-2 describes how to set up the preferred two-factor authentication method.
+- **Alternates:** If a required field is empty, the passwords differ, or the username or email is already registered, the system displays an error and lets the customer correct the form.
+- **Entities Involved:** Prospective customer, registration form, customer account, confirmation email.
 
 #### UC-1 — User Login
 - **Description:** Customers, admins, and hairdressers log into their accounts.
@@ -645,6 +650,19 @@ Handles console interaction for appointment management. Validates input format o
 | Admin | Jake | Completed | Yes | Yes |
 | Appointment | Julie | Completed | Yes | Yes |
 | Customer | Julie | Completed | Yes | Yes |
+
+### Test Plan
+
+These cases cover the Java console prototype. Start each case with fresh test data.
+
+| Test | Steps | Expected Result |
+| :--- | :--- | :--- |
+| Create a user | Create a customer with valid contact details, then try creating the same customer again. | The first request creates the customer. The duplicate is rejected and the user count stays the same. |
+| Update or remove a user | Update an existing user's contact details, then remove the user. | The new details are saved. After removal, the user can no longer be found by ID. |
+| Create an appointment | Book an appointment with a valid customer ID, stylist ID, and date/time. Repeat with the IDs swapped. | The valid booking is created. The request with the roles swapped is rejected. |
+| List appointments | Look up the booking by customer ID and then by stylist ID. | The booking appears in both lists. An unknown user ID returns an empty list. |
+| Modify an appointment | Select an existing booking and enter a new date and time. | The booking is updated successfully. |
+| Cancel an appointment | Cancel an active booking by ID, then try cancelling it again. | The first cancellation succeeds. The second is rejected. |
 
 ### Testing Results
 

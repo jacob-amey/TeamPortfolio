@@ -9,7 +9,13 @@
 
 </div>
 
-> **SalonApp** is a hair salon management application designed to simplify appointment scheduling and daily salon operations. It provides customers, stylists, and administrators with a centralized system to manage appointments, customer profiles, services, and rewards, making the salon experience more organized and efficient.
+## What our team delivered
+
+This portfolio documents a five-person software engineering project. Our Java console prototype supports user management and appointment creation, lookup, changes and cancellation. The proposed GUI, two-factor login, loyalty program and relational database belong to the design scope.
+
+**Jacob Amey’s contributions** include the [registration use case](https://github.com/jacob-amey/TeamPortfolio/commit/f4616fd), [data-flow documentation](https://github.com/jacob-amey/TeamPortfolio/commit/730c95d) and [test plan and coverage write-up](https://github.com/jacob-amey/TeamPortfolio/commit/2c57bf9).
+
+Follow an appointment from the [proposed booking flow](docs/images/dfd/booking-data-flow-diagram.png) to the [implemented service API](CodeDocumentation/docs/edu/secourse/salonapp/services/AppointmentService.html) and [test results](#testing-results). The application source is private.
 
 ## Table of Contents
 
@@ -20,7 +26,7 @@
   - [User Stories](#user-stories)
   - [Use Cases](#use-cases)
   - [Use Case Diagrams (UC-0 – UC-16)](#use-case-diagrams-uc-0--uc-16)
-- [4: Detailed Requirements](#4-detailed-requirements)
+- [4: Proposed design and detailed requirements](#4-proposed-design-and-detailed-requirements)
   - [a. CRC Cards](#a-crc-cards)
   - [b. UML Class Diagrams](#b-uml-class-diagrams)
   - [c. GUI Mock-Ups](#c-gui-mock-ups)
@@ -38,13 +44,15 @@
 ## 2: Description / Metaphor
 
 ### Project Description
-SalonApp streamlines day-to-day operations for a modern hair salon by replacing manual booking logs with a unified, role-based management system. Customers can browse services, check stylist availability, schedule or cancel appointments, and track loyalty reward points. Stylists can manage their working shifts and view upcoming client appointments, while administrators oversee staff accounts, schedules, user records, and the underlying relational database.
+The target design would support the following salon workflows.
+
+- **Customers** could browse services, check availability, book or cancel appointments and track loyalty points.
+- **Stylists** could manage shifts, update time off and review upcoming appointments.
+- **Administrators** could manage staff accounts, resolve scheduling conflicts and maintain user records in a relational database.
 
 ### System Metaphor
-SalonApp operates like a **digital salon front desk and master appointment book**:
-- **Customers** walk up to the counter to browse the service menu, check which stylists have open chairs, book or cancel visits, and check their loyalty punch card (reward points).
-- **Stylists (Hairdressers)** consult their personal station schedule, update their open hours or time off, and view upcoming bookings.
-- **Administrators** act as the salon manager behind the desk—onboarding or removing staff, resolving scheduling conflicts, overseeing customer accounts, and maintaining the salon's master ledger (database).
+
+The proposed interface would combine a **digital salon front desk and master appointment book**. Customers would see a service menu and loyalty card, stylists would have a station schedule and administrators would oversee the master ledger.
 
 ## 3: High-Level Requirements
 
@@ -363,7 +371,7 @@ Expand any category below to view the full use case specifications (description,
 
 ![UC-16 Diagram](docs/images/use-case-diagrams/uc-16.png)
 
-## 4: Detailed Requirements
+## 4: Proposed design and detailed requirements
 
 ### a. CRC Cards
 
